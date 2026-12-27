@@ -1,0 +1,15 @@
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# Nunca incluir chaves de assinatura
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.idsig
+keystore.properties
+signing.properties
